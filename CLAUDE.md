@@ -76,7 +76,7 @@ guarded by `social-cards/check_meta.py`. The canonical public URLs:
 | `sm3-specific-pages/setmaster3/` | `https://intake.wolfstrategyllc.com/setmaster3/` — **indexed**; the product page, two real downloads | 2026-08-05 (#144) |
 | `portfolio/` | `https://intake.wolfstrategyllc.com/portfolio/` | 2026-08-05 (#126) |
 | `github/` | `https://intake.wolfstrategyllc.com/github/` — **`noindex`**, direct-link only; one link, to `github.com/wolfpackdata` | 2026-08-07 (#155) |
-| `pilot-project/` | `https://intake.wolfstrategyllc.com/pilot-project/` — **`noindex`**, direct-link only; the $500-kickoff pilot offer | 2026-08-18 (#236) |
+| `pilot-project/` | `https://intake.wolfstrategyllc.com/pilot-project/` — **`noindex`**, direct-link only; the $1,500-kickoff pilot offer | 2026-08-18 (#236) |
 
 `sm3-specific-pages/` deploys as **two folders to the intake root** — the page folder and
 `sm3-assets/` — and `planning/` never deploys. **Copy the git-tracked file list, not the
@@ -208,11 +208,23 @@ side. It is the public sibling of the **direct-link Q3 page** in
 is *depth may differ, facts may not*. Planning set: `docs/public-rates-design-brief.md`
 (Ry's strategy), `docs/public-rates-design-spec.md` (blueprint + rulings ledger).
 
+⚠️ **THE Q3 PAGE IS ABANDONED — 2026-12-03 (#314), Ry: *"i never use it."*** This page is
+no longer derived from `wp-rates-page`, the consistency contract's mirror set no longer
+binds it, and **nothing is ported in either direction**. Every "mirror-set" and "Q3-first"
+line below is history. The Q3 page was not edited or unpublished; it simply stopped being a
+source. Pricing changes now land here directly, at Ry's instruction.
+
+⚠️ **REPRICED 2026-12-03 (#314).** The current published model: pilot **$1,500 kickoff**
+covering the **first 12 hours**, **$125/hr** after that, **8–12 hrs/week** recommended, and
+**no worked example** (the ≈ $2,900 figure was removed, not recomputed). The monthly tier
+tiles carry **no dollar figures**, only a % rate discount. **Hourly is gone from this page
+entirely**: the `$135/hr` rail became **"Deliverable based pricing available"**, a contract
+priced on one deliverable or milestone, **starting at $3,000**. Older dollar figures below
+($500, $85, 6 hours, 10–20 hrs, $2,900, $135) are history, not copy.
+
 Conventions the page must keep:
-- **Sync is prompted, not automatic:** when the Q3 page changes, Ry prompts a session here
-  to port the change per the contract (mirror set vs. enumerated deltas). A change that
-  fits no rule is a new ruling — ask Ry, then record it in the contract. Update the
-  *"rates last reviewed"* line (hero kicker + footer) whenever a sync lands.
+- **Update the *"rates last reviewed"* line** (hero kicker + footer) whenever pricing
+  changes. Last moved to December 2026 (#314).
 - **Evergreen:** no version stamp or quarter in the URL, headline, or framing.
 - **Book-first, one CTA:** every CTA is the 30-minute-call calendar link (#8; current
   URL per #32 — see the booking-link note in the `ai-coaching/` section) — no
@@ -241,17 +253,16 @@ Conventions the page must keep:
   6's own bold lead-in promoted out of the list with the rest of the sentence as its body.
   The three mono kickers and block 2's `hours per week` sub-label are the only strings the
   restyle added. ⚠️ **This is the first deliberate LAYOUT divergence from
-  `wp-rates-page`** — the pilot's six *facts* are still a mirror-set item under the
-  consistency contract, its layout is not, and the two pages are meant to differ here.
-  Don't "resync" them, and don't read the Q3 panel as a port that was forgotten.
-- **The pilot is a MIRROR-SET item, not a delta** — unlike R11, R13 and R14, which are
+  `wp-rates-page`**, and since 2026-12-03 the Q3 page is abandoned outright (above), so
+  there is nothing to resync. Block 2's worked-example bullet left with #314.
+- **History (until 2026-12-03): the pilot was a MIRROR-SET item, not a delta** — unlike R11, R13 and R14, which are
   public-page-only. Ry's sequencing ruling is that the pilot lands on the Q3 direct-link
-  page first and this page derives from it: it did on 2026-08-18 (`wp-rates-page#42`,
+  page first and this page derived from it: it did on 2026-08-18 (`wp-rates-page#42`,
   PR `#43`) as a band below the tiers, ported here the same day (#238), and the
   **2026-09-06 restructure went Q3-first again** (`wp-rates-page#50` → #283 here). Since
   that date it is a **`#pilot` SECTION above the tiers** — the first pricing on the page,
-  with `Pilot project` as the **first nav item** (spec R16) — and **six facts must match
-  on both pages**: the **$500 kickoff fee**, that it **covers the first 6 hours**,
+  with `Pilot project` as the **first nav item** (spec R16) — and **six facts had to match
+  on both pages** (superseded by #314, see the repricing note above): the **$500 kickoff fee**, that it **covers the first 6 hours**,
   **$85/hour after that** billed once at the end, **30 calendar days**, **10–20 hours a
   week as the recommendation**, and the **≈ $2,900** worked example. The section **lists
   no inclusions**, states **no total pilot price**, and names **no post-pilot rate or
@@ -742,7 +753,7 @@ Conventions the page must keep:
   **Re-measure after any change to that label, its padding, or its font — a screenshot cannot
   show you the remaining slack.**
 
-## `pilot-project/` — the $500-kickoff pilot project offer page
+## `pilot-project/` — the $1,500-kickoff pilot project offer page
 One short page offering a **30-day pilot engagement** — a lower-commitment first
 project for a prospect not ready for a monthly tier. Six blocks, one screen and a bit,
 at `https://intake.wolfstrategyllc.com/pilot-project/`. **Built and deployed 2026-08-18
@@ -756,14 +767,14 @@ such file was ever checked in; the original rulings survive only as prose commen
 is `social-cards/build_cards.py`'s *"plan A-5"* — grep the other two for `A-` and you find none. The new file does **not** reconstruct them — a rebuilt
 ledger would be a guess wearing the authority of a record. Flagged for Ry.
 
-**The model, as it now publishes:** **$500 kickoff fee** covering the client's **first 6
-hours** · **$85 / hour after that**, billed once at the end · **30 calendar days**, and
-nothing else billed until they are up · **the client sets the ceiling** (cap the hours, name
-a deliverable, or both; no minimum past the 6 covered hours) · **10–20 hours per week is the
-recommendation**, never a commitment · **≈ $2,900** for 10 hrs/week is the **only**
-total-shaped figure allowed anywhere, and it is explicitly an example · **day 31 is an open
-door** — a project tier, continued hourly, or stop, with **no post-pilot rate and no fence
-named** anywhere.
+**The model, as it now publishes (repriced 2026-12-03, #314):** **$1,500 kickoff fee**
+covering the client's **first 12 hours** · **$125 / hour after that**, billed once at the
+end · **30 calendar days**, and nothing else billed until they are up · **the client sets
+the ceiling** (cap the hours, name a deliverable, or both; no minimum past the 12 covered
+hours) · **8–12 hours per week is the recommendation**, never a commitment · **no
+total-shaped figure at all** (the ≈ $2,900 example was removed) · **day 31 is an open
+door**: a project tier, a deliverable-based contract, or stop, with **no post-pilot rate and
+no fence named** anywhere.
 
 Conventions the page must keep:
 - ⚠️ **THE NO-HOURS RULE IS RETIRED — 2026-09-06, Ry's call. Do not reinstate it, and do
@@ -838,9 +849,8 @@ Conventions the page must keep:
   the model change made its old subtitle false; the subtitle now reads *"Small kickoff price,
   no contract, invoiced on delivery."* — still price-free, so A-5 holds. `og:image:alt` did not
   move because the insets and title did not (alt describes the pixels — the `hire/` standing).
-- **The worked example stays "about $2,900" by ruling** (#296, Ry 2026-09-06). Dividing 30 days by
-  10 hours per week gives a higher figure; the copy follows the 4-week derivation and Ry
-  wants the example under $3,000. Do not "correct" it on any of the three pages.
+- **There is no worked example any more** (removed 2026-12-03, #314). The old "about
+  $2,900" ruling (#296) died with it. Don't recompute one at the new rate and add it back.
 
 **The pilot section on the rates pages (restructured 2026-09-06, #283 here,
 `wp-rates-page#50` upstream).** Both rates pages carried a full-width **band** offering the
@@ -848,10 +858,10 @@ pilot from 2026-08-18 (#238 here; upstream issue `wp-rates-page#42`, PR `#43`) �
 tiers, navy-ghost link, no nav item. On 2026-09-06 that band was **replaced on both pages**
 by a **`#pilot` section placed above the tiers**, the first pricing a reader meets, with
 `Pilot project` as the **first nav item**. It went to the **Q3 page first** by Ry's
-sequencing ruling, both in 2026-08 and again this round, so it remains a **mirror-set**
-item in the consistency contract, not a delta: the **$500 kickoff**, the **6 covered
+sequencing ruling, both in 2026-08 and again this round, so it was a **mirror-set**
+item in the consistency contract until the Q3 page was abandoned on 2026-12-03 (#314): the **$500 kickoff**, the **6 covered
 hours**, the **$85/hr**, the **30 calendar days**, the **10–20 hrs/week recommendation** and
-the **≈ $2,900 example** must match on both. Recorded as spec **R15** (placement reversal),
+the **≈ $2,900 example** had to match on both (all since repriced, #314). Recorded as spec **R15** (placement reversal),
 **R16** (the nav item) and §3.11a, and the public page's *"rates last reviewed"* line moved
 to **September 2026** in the hero kicker and the footer. The old band sat **after** the curve
 precisely so it would not anchor a reader at the cheapest number on the page; Ry overruled
