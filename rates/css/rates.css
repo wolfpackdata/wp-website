@@ -257,12 +257,13 @@ h1, h2, h3 { font-family: 'Roboto', system-ui, sans-serif; font-weight: 700; lin
 .pilot__cta { margin-top: 24px; }
 
 /* ==========================================================================
-   Hourly rail — the low-friction entry point
+   Deliverable rail — the section floor
    ========================================================================== */
 
-/* The section FLOOR since 2026-09-06 (#283), not its entry — the pilot section
-   opens the pricing and the tiers follow, so the rail closes on the base rate
-   that everything above is discounted from. The top margin is what keeps it
+/* The section FLOOR since 2026-09-06 (#283), not its entry: the pilot section
+   opens the pricing and the tiers follow. It carried the hourly base rate until
+   2026-12-03 (#314), when hourly left the page and deliverable-based pricing
+   took the same geometry. The top margin is what keeps it
    reading as a deliberate floor rather than an orphan under .tiers__caption. */
 .rail {
   margin-top: 40px;
@@ -310,8 +311,6 @@ h1, h2, h3 { font-family: 'Roboto', system-ui, sans-serif; font-weight: 700; lin
 .tier--featured .tier__badge { background: var(--coral); border-color: var(--coral); color: var(--navy); font-weight: 700; }
 .tier__name { font-size: 1.05rem; margin-bottom: 14px; }
 .tier__name span { color: var(--faint); font-family: 'Montserrat', sans-serif; font-weight: 400; font-size: 0.875rem; }
-.tier__price { font-family: 'Roboto', sans-serif; font-weight: 700; font-size: 2rem; }
-.tier__price span { font-size: 0.9375rem; font-weight: 400; color: var(--muted); font-family: 'Montserrat', sans-serif; }
 .tier__eff { font-size: 0.875rem; color: var(--muted); margin: 4px 0 20px; }
 .tier__eff strong { color: var(--white); font-weight: 600; }
 .tier__meta { border-top: 1px solid var(--line); font-size: 0.875rem; }

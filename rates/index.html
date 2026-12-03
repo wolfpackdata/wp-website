@@ -41,7 +41,7 @@
   <div class="wrap">
     <img class="hero__watermark" src="img/wolfpack-logo.png" alt="" aria-hidden="true">
     <div class="hero__inner">
-      <p class="k hero__kicker">Rates &amp; engagement guide · last reviewed September 2026</p>
+      <p class="k hero__kicker">Rates &amp; engagement guide · last reviewed December 2026</p>
       <h1 class="hero__title">Know the rate before the call.</h1>
       <p class="hero__lede">Pricing shouldn&rsquo;t require a discovery process. Review everything here, then let&rsquo;s have an exploratory call to see if the fit is real.</p>
       <div class="hero__ctas">
@@ -102,29 +102,22 @@
        "I realize this is a big change that offers a big discount, that is why
        I'm making it and putting it up top."
 
-       MIRROR-SET ITEM under docs/public-rates-consistency-contract.md, not a
-       delta: every fact here — the $500 kickoff, the 6 covered hours, $85/hr,
-       the 30 calendar days, the 10–20 hrs/week recommendation and the ~$2,900
-       example — must match the Q3 page exactly.
+       REPRICED 2026-12-03 (#314, Ry): $1,500 kickoff covering the first 12
+       hours, $125/hr after that, 8-12 hrs/week recommended. The ~$2,900 worked
+       example was removed outright, not recomputed. The Q3 direct-link page
+       (wp-rates-page) is ABANDONED as of the same date, so this section is no
+       longer a mirror-set item and nothing here is synced from it.
 
-       THE NO-HOURS RULE IS RETIRED, NOT WEAKENED (same date, same call). The
-       $85/hr pilot rate, the 6 covered hours and the 10-20 hrs/week
-       recommendation all publish. The old disarm sentence that used to close
-       the pilot band — the one arguing a pilot priced an outcome and so stood
-       apart from the rate curve — is retired with the rule it defended and
-       carries over nowhere, on this page or any other.
-
-       Derivation behind the one example figure:
-         4 weeks x 10 hrs = 40 hrs · 6 covered by the kickoff ·
-         34 x $85 = $2,890 ≈ $2,900 billed after 30 days.
-       The all-in total for that example is NEVER printed — not on the page,
-       not in this comment, not on the pilot page. $2,900 is the billed-after
-       figure and the only number of that shape allowed anywhere.
+       THE NO-HOURS RULE IS RETIRED, NOT WEAKENED (2026-09-06, Ry's call). The
+       pilot rate, the covered hours and the weekly recommendation all publish.
+       The old disarm sentence that used to close the pilot band, the one
+       arguing a pilot priced an outcome and so stood apart from the rate
+       curve, is retired with the rule it defended and carries over nowhere.
 
        Guardrails (Ry, 2026-09-06):
        · Do not list what is included. No product inventory, no deliverable list.
-       · Do not state a total pilot price. ~$2,900 is the only figure of that
-         shape and it is explicitly an example.
+       · Do not state a total pilot price, and no worked total either (the one
+         example figure left with #314).
        · Do not name a post-pilot rate or any fence. Day 31 stays open and is
          negotiated on the call.
        · CTA is navy-ghost. Never coral — the ration in css/rates.css is
@@ -135,21 +128,19 @@
       <div class="section__head">
         <span class="k section__kicker">Pilot project · 30-day engagement</span>
         <h2 class="section__title" id="pilot-title">What does a pilot project look like?</h2>
-        <p class="section__lede">A pilot is a 30-day working engagement. You pay $500 to start, get a low pilot hourly rate, and pay nothing until the 30 days are up.</p>
+        <p class="section__lede">A pilot is a 30-day working engagement. You pay $1,500 to start, work at a pilot hourly rate, and pay nothing more until the 30 days are up.</p>
       </div>
 
       <!-- Three blocks, not one panel (2026-09-08, #299). Ry's grouping: the
-           kickoff and the rate together, the pace and its worked example
-           together, day 31 on its own.
+           kickoff and the rate together, the pace on its own (its worked
+           example left 2026-12-03, #314), day 31 on its own.
 
            THE SIX BULLETS ARE VERBATIM. The only strings this restyle added are
            the three mono kickers and block 2's sub-label. Block 3's heading is
            bullet 6's own bold lead-in promoted out of the list, and the rest of
            that sentence is its body — so nothing is duplicated and no word is
-           rewritten. Editing any of this copy is a mirror-set change under
-           docs/public-rates-consistency-contract.md; the LAYOUT is not, and the
-           Q3 direct-link page (wp-rates-page) deliberately keeps the old single
-           panel. Don't "resync" the two layouts. -->
+           rewritten. The Q3 direct-link page (wp-rates-page) was abandoned on
+           2026-12-03 (#314); there is nothing left to resync this against. -->
       <div class="pblocks">
         <!-- Coral: the kickoff block takes the border + raised surface that
              .tier--featured already carries below. This is the one coral use
@@ -159,23 +150,22 @@
         <article class="pblock pblock--featured" aria-labelledby="pilot-b1">
           <div class="pblock__head">
             <span class="k pblock__label" id="pilot-b1">Kickoff &amp; rate</span>
-            <p class="pblock__figure">$500<span>kickoff fee</span></p>
+            <p class="pblock__figure">$1,500<span>kickoff fee</span></p>
           </div>
           <ul class="pblock__points">
-            <li><strong>$500 to get started.</strong> The kickoff fee covers your first 6 hours.</li>
-            <li><strong>$85 / hour after that.</strong> The pilot rate, billed once at the end of the 30 calendar days.</li>
-            <li><strong>You set the ceiling.</strong> Cap the hours, name a deliverable, or both. Past the 6 hours the kickoff covers, there is no minimum.</li>
+            <li><strong>$1,500 to get started.</strong> The kickoff fee covers your first 12 hours.</li>
+            <li><strong>$125 / hour after that.</strong> The pilot rate, billed once at the end of the 30 calendar days.</li>
+            <li><strong>You set the ceiling.</strong> Cap the hours, name a deliverable, or both. Past the 12 hours the kickoff covers, there is no minimum.</li>
           </ul>
         </article>
 
         <article class="pblock" aria-labelledby="pilot-b2">
           <div class="pblock__head">
             <span class="k pblock__label" id="pilot-b2">Recommended pace</span>
-            <p class="pblock__figure">10–20<span>hours per week</span></p>
+            <p class="pblock__figure">8–12<span>hours per week</span></p>
           </div>
           <ul class="pblock__points">
-            <li><strong>10–20 hours per week is the recommendation.</strong> The range where a significant deliverable or a working system actually gets built inside the window.</li>
-            <li><strong>What that looks like:</strong> 10 hours per week for 30 days works out to about <strong>$2,900</strong> billed at the end.</li>
+            <li><strong>8–12 hours per week is the recommendation.</strong> The range where a significant deliverable or a working system actually gets built inside the window.</li>
           </ul>
         </article>
 
@@ -184,7 +174,7 @@
             <span class="k pblock__label" id="pilot-b3">After the 30 days</span>
             <p class="pblock__lead">Day 31 is an open door.</p>
           </div>
-          <p class="pblock__body">Roll into a project tier, keep going hourly as needed, or stop, with no obligation.</p>
+          <p class="pblock__body">Roll into a project tier, scope a deliverable-based contract, or stop, with no obligation.</p>
         </article>
       </div>
 
@@ -198,15 +188,14 @@
       <div class="section__head">
         <span class="k section__kicker">AI Engineering &amp; Applications</span>
         <h2 class="section__title" id="engagements-title">Monthly project tiers</h2>
-        <p class="section__lede">One rate curve governs everything: the more time you block off, the less each hour costs. The discount from the hourly rate is already built into every project tier. No bundles, no feature gates. All projects include AI development and integration costs; client provides production AI accounts when required.</p>
+        <p class="section__lede">One rate curve governs everything: the more time you block off, the less each hour costs. That discount is already built into every project tier. No bundles, no feature gates. All projects include AI development and integration costs; client provides production AI accounts when required.</p>
       </div>
 
       <!-- Project tiers -->
       <div class="tiers">
         <article class="tier" aria-labelledby="tier-base">
           <h3 class="tier__name" id="tier-base">Project · Base <span>· the proving ground</span></h3>
-          <p class="tier__price">$10,800<span> / month</span></p>
-          <p class="tier__eff">effective <strong>$125/hr</strong> · save 10% vs hourly</p>
+          <p class="tier__eff"><strong>10%</strong> rate discount built in</p>
           <dl class="tier__meta">
             <div><dt>Reserved time</dt><dd>20 hrs / week</dd></div>
             <div><dt>Contract</dt><dd>1 month</dd></div>
@@ -218,8 +207,7 @@
         <article class="tier tier--featured" aria-labelledby="tier-focus">
           <p class="tier__badge">Most popular</p>
           <h3 class="tier__name" id="tier-focus">Project · Focus <span>· the sweet spot</span></h3>
-          <p class="tier__price">$12,400<span> / month</span></p>
-          <p class="tier__eff">effective <strong>$115/hr</strong> · save 15% vs hourly</p>
+          <p class="tier__eff"><strong>15%</strong> rate discount built in</p>
           <dl class="tier__meta">
             <div><dt>Reserved time</dt><dd>25 hrs / week</dd></div>
             <div><dt>Contract</dt><dd>2 months</dd></div>
@@ -230,8 +218,7 @@
         <article class="tier" aria-labelledby="tier-solo">
           <p class="tier__badge">Best rate</p>
           <h3 class="tier__name" id="tier-solo">Project · Solo <span>· full throttle</span></h3>
-          <p class="tier__price">$13,500<span> / month</span></p>
-          <p class="tier__eff">effective <strong>$105/hr</strong> · save 20% vs hourly</p>
+          <p class="tier__eff"><strong>20%</strong> rate discount built in</p>
           <dl class="tier__meta">
             <div><dt>Reserved time</dt><dd>30+ hrs / week</dd></div>
             <div><dt>Contract</dt><dd>3 months</dd></div>
@@ -241,32 +228,32 @@
       </div>
       <p class="tiers__caption">A project tier buys two things: a lower rate, and a guarantee that the time is blocked off for your project.</p>
 
-      <!-- The hourly rail — the section FLOOR since 2026-09-06 (#283). It was
-           the section's entry until the pilot section took that job; a reader
-           meets the pilot, then the tiers, then the base rate everything is
-           discounted from. Its column label reads BASE RATE W/O CONTRACT for
-           the same reason the old entry-point label no longer would. Mirror of
-           the Q3 page's move (wp-rates-page#48). -->
+      <!-- The deliverable rail, the section FLOOR. It was the HOURLY rail
+           (base rate $135/hr, no contract) until 2026-12-03 (#314), when Ry
+           dropped hourly from this page entirely and replaced it with
+           deliverable-based pricing. Same .rail geometry; only the copy moved.
+           The supporting columns are drafted copy for Ry's review, and carry no
+           guarantee beyond what the price itself states. -->
       <article class="rail" aria-labelledby="rail-title">
         <div>
-          <span class="k rail__col-label">Base rate w/o contract</span>
-          <h3 id="rail-title">Hourly</h3>
-          <p class="rail__price">$135<span> / hour</span></p>
-          <p class="rail__tag">The smallest possible commitment, and a built-in ramp to a project tier.</p>
+          <span class="k rail__col-label">Deliverable based pricing available</span>
+          <h3 id="rail-title">Priced by the deliverable</h3>
+          <p class="rail__price"><span>starting at </span>$3,000</p>
+          <p class="rail__tag">A contract built around one defined deliverable or milestone, not reserved time.</p>
         </div>
         <div>
           <span class="k rail__col-label">Structure</span>
           <ul class="rail__facts">
-            <li>No contract · 4-hour minimum</li>
-            <li>Under 10 hours / week</li>
+            <li>One fixed price per deliverable or milestone</li>
+            <li>Scope and acceptance agreed in writing up front</li>
             <li>Billed on delivery</li>
           </ul>
         </div>
         <div>
           <span class="k rail__col-label">Built-in advantages</span>
           <ul class="rail__perks">
-            <li>2 bonus hours credited for every 15 hours booked</li>
-            <li>Upgrade to any project tier anytime, pro-rated and no friction</li>
+            <li>You know the full cost before work starts</li>
+            <li>Move into any project tier when the work outgrows one deliverable</li>
           </ul>
         </div>
       </article>
@@ -420,7 +407,7 @@
         <div class="term">
           <h3>Contracts &amp; notice</h3>
           <ul>
-            <li>Hourly has no contract</li>
+            <li>Pilot and deliverable-based work carry no ongoing contract</li>
             <li>Ending a project contract requires 30 days&rsquo; notice</li>
             <li>Questions are always welcome at <a href="mailto:fin@wolfstrategyllc.com">fin@wolfstrategyllc.com</a></li>
           </ul>
@@ -473,7 +460,7 @@
 <footer class="foot">
   <div class="wrap foot__inner">
     <p class="foot__wordmark">Wolfpack Data &amp; Strategy</p>
-    <p class="foot__meta">Rates last reviewed September 2026 · <a href="https://wolfstrategyllc.com">wolfstrategyLLC.com</a></p>
+    <p class="foot__meta">Rates last reviewed December 2026 · <a href="https://wolfstrategyllc.com">wolfstrategyLLC.com</a></p>
   </div>
 </footer>
 
