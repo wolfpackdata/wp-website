@@ -88,6 +88,20 @@ and a folder mirror would publish it. `git ls-files sm3-specific-pages/…` is t
 Pages can be turned back on if a page ever needs to serve from here — it was
 `source: main /`, `build_type: legacy`, no CNAME, HTTPS enforced.
 
+## Every CTA is the contact page — no booking links (2026-12-21, #317)
+
+**Every call to action on every page goes to `https://www.wolfstrategyllc.com/contact-3`,
+same tab, labeled _Contact us_** — _Contact Ryan_ on the four `hire/` pages and the
+SetMaster 3 case study, which speak in Ry's voice. Ry retired every Google Calendar booking
+link on 2026-12-21: the visitor uses the contact form to request a meeting or describe the
+services they need, and the calendar goes out in the reply. **`git grep calendar.app.google
+-- '*.html'` must stay empty** outside `planning/`. Wherever this file says *the intro call*,
+*the calendar CTA* or *book-first*, read **the contact-page CTA**: the single-destination
+rules are unchanged, only the destination moved. The six repo-sourced Wix blog posts were
+switched and republished the same day; the Wix home and contact pages are edited in the Wix
+UI, and the Q3 page (`wp-rates-page`) and the intake repo's `/welcome/` page are switched in
+their own repos.
+
 ## Social readiness — verify it, never assume it
 
 **Every published page must be ready to be pasted into LinkedIn, and a session confirms that
@@ -214,9 +228,11 @@ Conventions the page must keep:
   fits no rule is a new ruling — ask Ry, then record it in the contract. Update the
   *"rates last reviewed"* line (hero kicker + footer) whenever a sync lands.
 - **Evergreen:** no version stamp or quarter in the URL, headline, or framing.
-- **Book-first, one CTA:** every CTA is the 30-minute-call calendar link (#8; current
-  URL per #32 — see the booking-link note in the `ai-coaching/` section) — no
-  intake-form links. **Three exceptions that aren't one**, all navy-ghost, all
+- **One CTA, the contact page:** every CTA is **Contact us** →
+  `/contact-3` (#317, 2026-12-21; it was the 30-minute-call calendar until then, #8/#32) —
+  no intake-form links. Three instances: nav, hero, closing; the call-section CTA and the
+  coaching section's coral-ghost CTA were removed as redundant, and the coral ration went
+  **down two** with them. **Three exceptions that aren't one**, all navy-ghost, all
   consideration-stage links rather than funnel forks, and none displacing the calendar
   CTA as primary: the coaching section's link to the ROI calculator (spec R11, mirrors
   `wp-rates-page#39`), the closing `#work` section's *"See recent projects"* link to
@@ -292,16 +308,11 @@ Conventions the page must keep:
   coral is a fill, text on it is navy, never white (AA).
 - **Public and indexable** (unlike the noindex rates page), and **no external requests** —
   fonts and images are self-hosted in the subfolder.
-- **30-minute-call CTAs use the intro calendar — current URL
-  `https://calendar.app.google/zHNd1NA9wzb4VRLw5`** (#32, 2026-07-28; supersedes
-  `WUQnihH9GEEJRMARA`, #8). Google periodically regenerates share URLs for the *same*
-  calendar, so older intro-call URLs (like `WUQ…`) still resolve to the same booking page
-  — this page deliberately stays on `WUQ…` for now (Ry, 2026-07-28); use the current URL
-  for new/edited CTAs. The `…/13EANJ63HKqMc76z6` link is genuinely different — the
-  **45-minute tutoring-engagements calendar**, valid for tutoring only, never for the call
-  funnel. (History: the rates page once shipped a third, wrong link —
-  `wolfpackdata/wp-rates-page#21`.) The funnel is book-first: the intake link
-  is sent after booking, so this page deliberately does not link the intake form.
+- **CTAs go to the contact page, labeled _Contact us_** (#317, 2026-12-21) — nav and hero
+  only; the closing contact section keeps its email/phone/LinkedIn list but lost its
+  duplicate button. Until that date this page used the `WUQ…` intro calendar. The funnel is
+  now contact-first: the intake link is sent once the first session is set, so this page
+  still deliberately does not link the intake form.
 - The reviews section holds **dashed placeholder cards** until Ry inserts real student
   reviews (instructions live in an HTML comment above that section — don't remove it
   until real reviews are in).
