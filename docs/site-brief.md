@@ -202,8 +202,8 @@ as a fifth category. Same for the time axis, which every lane shares.
 
 | Page | Count | Last moved | Enumeration |
 |---|---|---|---|
-| `rates/` | **6** *(shipped sheet enumerates 7 — see Ruling X-3)* | **2026-12-21** (#317) — **DOWN 2**: the call-section CTA and the coaching ghost CTA left when the booking links became the contact page. Previous move 2026-09-08 (#299), **UP**, the first increase on this sheet | nav CTA · featured tier (border + badge) · **pilot kickoff block (border + raised surface)** · contact CTA · link hover · focus ring. **Ruling X-3** — the shipped sheet also lists a hero CTA, so its own enumeration runs one ahead of this column; the 2026-09-08 addition moved both numbers by one and did **not** resolve the original discrepancy. Hero kicker is deliberately **not** accent here, unlike the Q3 page. **The kickoff block is the increase Ry authorized** when he asked for the three-block pilot restyle; it reuses `.tier--featured`'s exact treatment, and the pilot's ghost CTA stays navy |
-| `ai-coaching/` | **7** | **2026-12-21** (#317) — **DOWN 1**: the contact-section solid CTA left as a duplicate of the hero's. It was 8 (ruled 2026-08-09) and had not moved since 2026-07-22 (#3) | nav CTA · hero kicker · hero solid CTA · 24/7 support bridge band · price-band left border · link hover · focus ring. **See the note below** |
+| `rates/` | **8** *(shipped sheet enumerates 9 — see Ruling X-3)* | **2026-09-08** (#299) — **UP**, the first increase on this sheet | nav CTA · featured tier (border + badge) · **pilot kickoff block (border + raised surface)** · call-section CTA · coaching ghost CTA · contact CTA · link hover · focus ring. **Ruling X-3** — the shipped sheet also lists a hero CTA, so its own enumeration runs one ahead of this column; the 2026-09-08 addition moved both numbers by one and did **not** resolve the original discrepancy. Hero kicker is deliberately **not** accent here, unlike the Q3 page. **The kickoff block is the increase Ry authorized** when he asked for the three-block pilot restyle; it reuses `.tier--featured`'s exact treatment, and the pilot's ghost CTA stays navy |
+| `ai-coaching/` | **8** — ruled 2026-08-09 | **2026-07-22** (#3) — never moved since | nav CTA · hero kicker · hero solid CTA · contact solid CTA · 24/7 support bridge band · price-band left border · link hover · focus ring. **See the note below** |
 | `hire/` | 8 | 2026-07-30 (set at build) | nav CTA · hero CTA · hero contact-line rule · availability status dot · IN PREPARATION chip · closing contact CTA · link hover · focus ring |
 | `portfolio/` | 6 | **2026-08-04** | nav CTA · closing intro-call button *(was hero CTA until #130 — moved, not duplicated)* · hero rule · IN PREPARATION chip *(live but unused)* · link hover · focus ring |
 | `case_studies/` | 6 | **2026-08-04** (#92) — set at build, never moved | nav CTA · hero rule · pull-quote rule · closing CTA · link hover · focus ring. **The refusal list grew 2026-08-11 (#172); the count did not** — a ~6,000-word report brought source-link glyphs, a five-step deal-value scale, two macro bands, highlighted table rows, part numbers, era cards and an "open full width" affordance, and not one of them became coral |
@@ -334,7 +334,7 @@ excluded by design (two strings on the page, #158).
 | Field | Value |
 |---|---|
 | **Copy posture** | **Transparency — site-wide** (ruled by Ry, 2026-08-09). Named at source on `rates/` — *"the rates page with nothing to hide; transparency is the hook, the call is the ask"* — and the same posture is visible on four independent pages: the not-salesy contract bans urgency, scarcity, gates and dark patterns; `github/` is explicitly *"not to funnel people"*; the case studies name no client and invent no testimonial; and the ban on *"book before rates change"* is checked against the 90-day-notice term. Urgency and scarcity are banned **outright** here, not merely when false |
-| Default destinations per page | **1** — the contact page (`/contact-3`, **Contact us**) since 2026-12-21 (#317); it was the "book-first" calendar rule before |
+| Default destinations per page | **1** — the "book-first" rule |
 | What counts as site chrome | The header wordmark's link to the company home page (precedent set #126) |
 | Adding one requires | A written ruling, recorded in the page's design plan or the rulings ledger |
 | Subordination rule | Navy-ghost, never the accent; never displaces the primary CTA |
@@ -382,7 +382,7 @@ decisions**, and this table is incomplete until that pass happens. See the open 
 | Page | Audience | Indexed? | What this audience makes the page exclude |
 |---|---|---|---|
 | `rates/` | Clients | Indexed | Kickoff-retainer amounts, rate-ladder chart, intake links |
-| `ai-coaching/` | Clients, coaching specifically | Indexed | Intake links (contact-first since #317) |
+| `ai-coaching/` | Clients, coaching specifically | Indexed | Intake links (book-first) |
 | `hire/` | Hiring managers | **noindex** | Nothing — carries the full résumé |
 | `portfolio/` | **Both at once** | Indexed | **All résumé apparatus** — timeline, experience bullets, expertise matrix, education, downloads. Work evidence reads the same to both audiences; career narrative does not |
 | `case_studies/` | Founders, SMB directors, operating executives | Indexed | Client names, invented testimonials, **and any claimed outcome** — the stat tiles carry build, artifact and method facts only |
@@ -413,7 +413,7 @@ decisions**, and this table is incomplete until that pass happens. See the open 
 | Contact block | Built `.docx` | check 5 | — |
 | **The master palette — 11 tokens** | **7 stylesheets**, each re-declaring them | ❌ **NONE** | — |
 | The figure ground — 5 of 6 values | `case-study.css` (`--fig-*`) and `sm3-case.css` (`--app-*`) | ❌ **NONE** | — |
-| Contact-page CTA URL (was the booking calendar URL until #317) | Every deployed page except `github/` and `setmaster3/`, plus the upstream `wp-rates-page` | ❌ **NONE** — `git grep calendar.app.google` should return nothing | — |
+| Booking calendar URL | `rates/`, `hire/` ×2, `ai-coaching/`, plus the upstream `wp-rates-page` | ❌ **NONE** — governed by a written contract, not a check | — |
 | **The music-gear report's copy** — every figure, caption, footnote and confidence note | `dj-gear-study`'s `docs/strategy/01-ma-landscape-2016-2026.md`, vendored into `case_studies/consolidation_under_pressure/planning/`, and that page's HTML | ✅ **`planning/verify_copy.py`** *(added 2026-08-11, #172)* | **Yes** — every structural check asserts it found its anchor before asserting the anchor is right |
 
 The guard is **directional**: a page may show a subset of the résumé's projects, never a
