@@ -100,8 +100,9 @@ neither file needs it.
 - **Closing CTA:** <destination and label>
 - **Inline links:** <any in-body links, and where they go>
 
-> The current intro-call calendar is `https://calendar.app.google/zHNd1NA9wzb4VRLw5`. The
-> `…/13EANJ63HKqMc76z6` link is the 45-minute tutoring calendar and is never the funnel CTA.
+> Since 2026-12-21 (#317) the closing CTA is the contact page,
+> `https://www.wolfstrategyllc.com/contact-3`, labeled **Contact us**. No post links a
+> Google Calendar booking URL any more; the calendar is sent in replies to the contact form.
 
 ---
 

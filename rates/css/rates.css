@@ -7,8 +7,8 @@
 
    Coral discipline, in one place so it can't drift: coral is allowed on the
    nav CTA, the hero CTA, the featured tier (border + badge), the PILOT'S
-   KICKOFF BLOCK (border + raised surface), the call-section CTA, the coaching
-   ghost CTA, the contact CTA, link hover, and the focus ring. Nothing else —
+   KICKOFF BLOCK (border + raised surface), the contact CTA, link hover, and
+   the focus ring. Nothing else —
    the hero kicker is deliberately NOT coral here (unlike the Q3 page). Where
    coral is a FILL, text on it is navy (5.8:1), never white (fails AA).
 
@@ -21,6 +21,10 @@
    this block, when he asked for the three-block restyle. It is a decision on
    one placement, NOT a relaxation: a session still may not add a coral use on
    its own judgment. The pilot's ghost CTA below stays navy.
+
+   DOWN TWO ON 2026-12-21 (#317): the call-section CTA and the coaching
+   section's coral-ghost CTA were removed when every booking link became the
+   contact page; the nav, hero and closing contact CTAs cover them.
    ========================================================================== */
 
 :root {
@@ -142,8 +146,6 @@ h1, h2, h3 { font-family: 'Roboto', system-ui, sans-serif; font-weight: 700; lin
 .btn--solid:hover { color: var(--navy); filter: brightness(1.08); }
 .btn--ghost { border: 1px solid var(--line); color: var(--white); }
 .btn--ghost:hover { border-color: var(--coral); color: var(--coral); }
-.btn--coral-ghost { border: 1px solid var(--coral); color: var(--coral); }
-.btn--coral-ghost:hover { background: var(--coral); color: var(--navy); }
 .hero__stats { display: flex; flex-wrap: wrap; gap: 10px 26px; list-style: none; }
 .hero__stats li {
   font-family: var(--mono); font-size: 0.9375rem; letter-spacing: 0.06em;
@@ -161,7 +163,6 @@ h1, h2, h3 { font-family: 'Roboto', system-ui, sans-serif; font-weight: 700; lin
 .section__kicker { display: block; margin-bottom: 12px; }
 .section__title { font-size: clamp(1.6rem, 3vw, 2.1rem); margin-bottom: 14px; }
 .section__lede { color: var(--muted); }
-.section__cta { margin-top: 36px; }
 
 /* ==========================================================================
    Who this is for — the two paths, before any price

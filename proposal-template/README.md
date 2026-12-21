@@ -48,9 +48,9 @@ There are two kinds:
 | `{{STEP_1}}`, `{{STEP_2}}`, `{{STEP_3}}` | Labels for the three boxes in the placeholder figure (optional approach section). Keep each to about ten characters so it fits its box at phone width |
 | `{{VIDEO_URL}}` | Link to the recorded walkthrough (optional video section) |
 | `{{VIDEO_HOST}}` | Name of the video host, shown under the play button (optional video section) |
-| `{{CTA_URL}}` | Booking link used by both the nav CTA and the closing CTA |
-| `{{NAV_CTA_LABEL}}` | Nav button text, such as "Book a call" |
-| `{{CLOSING_CTA_LABEL}}` | Closing button text, such as "Book a 30-minute call" |
+| `{{CTA_URL}}` | Link used by both the nav CTA and the closing CTA. Default: the contact page, `https://www.wolfstrategyllc.com/contact-3` (#317) |
+| `{{NAV_CTA_LABEL}}` | Nav button text, such as "Contact us" |
+| `{{CLOSING_CTA_LABEL}}` | Closing button text, such as "Contact us" |
 | `{{CONTACT_EMAIL}}` | Footer contact address (used as link text and in the `mailto:`) |
 | `{{WEBSITE_URL}}` | Footer website link |
 | `{{WEBSITE_LABEL}}` | Footer website link text |

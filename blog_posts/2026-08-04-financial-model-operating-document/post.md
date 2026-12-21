@@ -71,7 +71,7 @@ Wolfpack builds operational financial models for startups and small to medium
 businesses. If you want help building the first one, the fastest way to start is
 a call.
 
-**[Work With Wolfpack](https://calendar.app.google/zHNd1NA9wzb4VRLw5)**
+**[Contact us](https://www.wolfstrategyllc.com/contact-3)**
 
 <!--
 Wix draft post id: 5ea73438-d74b-4ce4-ae67-72086e0ae957

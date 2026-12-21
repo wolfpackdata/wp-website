@@ -73,4 +73,4 @@ Because it makes me faster, not slower. A contractor who can reach everything ha
 
 Nobody merges to main without an owner's approval. A sandbox and a non-production database are the default. Everything is provisioned in accounts the company owns, with contractor access one person can revoke in under a minute. Every token is scoped, expiring, and stored outside the code. Any AI agent runs under its own identity, with a written rulebook and hard stops a human cannot talk it out of.
 
-If your current contractor already does all of this, keep them. If you would like to talk through what it would look like in your company, [book a 30-minute intro call](https://calendar.app.google/zHNd1NA9wzb4VRLw5). I will bring the lock.
+If your current contractor already does all of this, keep them. If you would like to talk through what it would look like in your company, [send us a message](https://www.wolfstrategyllc.com/contact-3). I will bring the lock.

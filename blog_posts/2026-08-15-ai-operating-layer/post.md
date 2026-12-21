@@ -141,7 +141,7 @@ project maintenance, too much developer time spent maintaining context, and AI
 that needs adult supervision — the fastest way to find out whether the pattern
 fits is a conversation.
 
-**[Work With Wolfpack](https://calendar.app.google/zHNd1NA9wzb4VRLw5)**
+**[Contact us](https://www.wolfstrategyllc.com/contact-3)**
 
 <!--
 NOT PUSHED TO WIX. Ry's instruction, 2026-08-15: plan and write the post, do not
