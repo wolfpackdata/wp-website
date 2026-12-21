@@ -210,6 +210,6 @@ I'm very delivery-focused, and I analyze every deliverable from Python through t
 
 If the work you're picturing sounds like it's inside the Wolfpack wheelhouse — analytics, AI enablement, operational systems, product thinking, or connecting messy business data into something powerful — let's have a call.
 
-[Book a 30-minute intro call](https://calendar.app.google/zHNd1NA9wzb4VRLw5)
+[Contact us](https://www.wolfstrategyllc.com/contact-3)
 
 [See recent projects in the portfolio](https://intake.wolfstrategyllc.com/portfolio/)

@@ -35,11 +35,10 @@ sync is a prompted, manual port (see §3).
 - Terms values that the public page shows: no added fees/taxes · ACH −2% ·
   2-yr grandfathering · ≥90-day rate-change notice · no-contract hourly · 30-day project
   notice · `fin@wolfstrategyllc.com`. (Net 7 dropped from the public page — see D10.)
-- The booking calendar URL for 30-minute-call CTAs:
-  `https://calendar.app.google/zHNd1NA9wzb4VRLw5` — the Q3 page's current link, mirrored
-  here 2026-07-28 (#32; supersedes `WUQnihH9GEEJRMARA`, #8). ℹ️ Google periodically
-  regenerates share URLs for the **same** calendar (Ry, 2026-07-28), so a URL difference
-  between pages is benign — old intro-call URLs keep resolving to the same booking page.
+- The CTA destination: **the contact page**, `https://www.wolfstrategyllc.com/contact-3`,
+  labeled **Contact us**, same tab (Ry, 2026-12-21, #317). It replaced the booking calendar
+  (`https://calendar.app.google/zHNd1NA9wzb4VRLw5`, #32), which no page links any more —
+  the contact form is where a visitor requests the meeting.
   Still mirror the Q3 page's current URL on each sync so the pair stays textually
   consistent. The `13EANJ…` link is the separate **45-minute tutoring calendar** — never
   use it for 30-minute-call CTAs. (The Q3 page also once shipped a third, wrong link —
@@ -138,7 +137,7 @@ sync is a prompted, manual port (see §3).
 | D4 | New "context before numbers" framing section + **standard-engagements / custom-quote note** | Brief directives |
 | D5 | **No kickoff-retainer amounts**: the Q3 page's flat **$1,500** per-tier retainer rows and its hourly **"kick off for $500 — covers your first 4 hours"** line have no counterpart here, so those facts stay **Q3-only**. ⚠️ That $500 is the **hourly** kickoff covering **4** hours — not the pilot's $500 kickoff covering **6**; the two figures collide and are different offers. | Ruled: monthly prices yes, itemization no. **The rate-ladder half of this delta RETIRED 2026-09-06**: the bar chart was deleted from the Q3 page (`wp-rates-page#50`), so the two pages converge there and there is nothing left to diverge from. Its caption survives upstream as `.tiers__caption`, which this page also carries |
 | D6 | Process section reframed as "the call" — what it is / isn't — and promoted; retainer language softened | The call is the conversion goal |
-| D7 | **No intake-form links anywhere**; coaching CTA is the calendar | Book-first funnel (intake sent after booking) — matches `ai-coaching/` |
+| D7 | **No intake-form links anywhere**; coaching is covered by the page's contact CTAs (the coaching section's own CTA was removed 2026-12-21, #317) | Contact-first funnel (intake sent after the first session is set) — matches `ai-coaching/` |
 | D8 | Coupon bridge compressed to a one-line perk; $50-invoice-credit mechanics omitted | Deal mechanics read transactional to strangers |
 | D9 | **No application-screenshot portfolio grid** and no placeholder button; proof = hero stats + compact About | Proof lives on the upcoming Applications page; dead buttons spend trust. **Resolved 2026-08-05 — see D15:** that page shipped, and the public page now links it rather than rebuilding a grid. The grid itself is still banned here |
 | D10 | Terms condensed to the trust-bearing subset (§1); retainer-due-in-full, coaching-billing mechanics, **and the Net-7 line** omitted (Net-7 drop ruled by Ry in draft-1 feedback, 2026-07-23) | Match depth to what the page shows |

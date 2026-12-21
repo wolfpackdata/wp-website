@@ -4,7 +4,8 @@
    Design system inherited from wp-rates-page (css/rates.css).
 
    Coral discipline, in one place so it can't drift: coral is allowed on the
-   nav CTA, the hero kicker, the solid CTAs (hero + contact), the two accent
+   nav CTA, the hero kicker, the solid hero CTA (the closing contact-section
+   duplicate left 2026-12-21, #317), the two accent
    bands (24/7 support bridge + price band left border), link hover, and the
    focus ring. Nothing else. Where coral is a FILL, text on it is navy
    (5.8:1), never white (fails AA).

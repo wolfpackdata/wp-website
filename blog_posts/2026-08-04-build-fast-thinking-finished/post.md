@@ -74,7 +74,7 @@ gets mirrored publicly without leaking it.
 
 SetMaster 3 does not contain any AI. It was built with it.
 
-**[Work With Wolfpack](https://calendar.app.google/zHNd1NA9wzb4VRLw5)**
+**[Contact us](https://www.wolfstrategyllc.com/contact-3)**
 
 *SetMaster 3 is independent fan software and is not affiliated with, endorsed
 by, or sponsored by Native Instruments®, Spotify®, or Exportify.

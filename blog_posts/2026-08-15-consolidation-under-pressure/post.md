@@ -101,7 +101,7 @@ row, the figures that can be checked separated from the ones that cannot, and th
 gaps stated rather than papered over. If that is the shape of the problem in front
 of you, start with a call.
 
-**[Work With Wolfpack](https://calendar.app.google/zHNd1NA9wzb4VRLw5)**
+**[Contact us](https://www.wolfstrategyllc.com/contact-3)**
 
 <!--
 PUSHED TO WIX 2026-08-15 as an UNPUBLISHED draft — ID
